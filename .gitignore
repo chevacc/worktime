@@ -1,0 +1,16 @@
+# Личные данные: никогда не коммитить
+config.json
+*.db
+*.db-wal
+*.db-shm
+*.log
+*.log.*
+*.tmp
+
+# Сборка
+build/
+dist/
+__pycache__/
+*.pyc
+dist_new/
+docs/private/
